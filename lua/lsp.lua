@@ -1,8 +1,6 @@
-local lspconfig = require("lspconfig")
-
--- C++ setup
-lspconfig.clangd.setup({})
-
--- Go setup
-lspconfig.gopls.setup({})
+vim.lsp.enable({
+  "gopls",
+  "clangd",
+})
+vim.diagnostic.config({ virtual_text = true })
 

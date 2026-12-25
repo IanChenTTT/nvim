@@ -1,5 +1,8 @@
-vim.g.mapleader = " "
-require("config.lazy")
-require("options")
-require("mappings")
+require('config')
+require('floaterm')
+require('status')
+require('keymap')
+require('plug')
+require('deco')
+require('lsp')
 
